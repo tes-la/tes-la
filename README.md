@@ -1,4 +1,7 @@
-<img src="assets/header.svg" alt="Derrick: I build things, take them apart, and try to understand why they work." width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Derrick: I build things, take them apart, and try to understand why they work." width="100%">
+</picture>
 
 I'm interested in the parts of software most people never see: how information moves, where it lives, what happens when a connection breaks, and what a server actually needs to know (and, more importantly, what it doesn't).
 
